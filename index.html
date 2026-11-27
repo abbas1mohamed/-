@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block content %}
+<section class="hero">
+  <h1>مرحبًا بك في منصة تعلّم</h1>
+  <p>منصة دورات تقنية واقعية، وهي في الحقيقة مختبر ثغرات لتدريبك على اكتشاف الثغرات وإصلاحها داخل بيئتك المحلية.</p>
+  <a class="btn" href="/lab">ابدأ من مختبر الثغرات</a>
+</section>
+<h2>دورات مختارة</h2>
+<div class="grid">{% for r in courses %}
+  <a class="card" href="/course/{{ r[0] }}"><h3>{{ r[1] }}</h3><p>{{ r[2] }}</p></a>{% endfor %}</div>
+{% endblock %}
